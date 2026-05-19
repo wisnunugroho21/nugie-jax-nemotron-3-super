@@ -242,7 +242,7 @@ class NemotronConfig:
 # =============================================================================
 
 
-def _build_mamba(config: NemotronConfig, rngs: nnx.Rngs) -> Mamba2Block:
+def _build_mamba(config: NemotronConfig | NemotronSuperConfig, rngs: nnx.Rngs) -> Mamba2Block:
     return Mamba2Block(
         d_model=config.d_model,
         d_state=config.mamba_d_state,

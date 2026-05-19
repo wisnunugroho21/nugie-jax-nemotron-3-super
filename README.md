@@ -82,7 +82,7 @@ Each mixer is followed by a **MoE** layer (Sparse MoE for Nano, Latent MoE for S
 
 ```bash
 # Clone or navigate to the project
-cd nugie-jax-nemotron-3-nano
+cd nugie-jax-nemotron-3-super
 
 # Create and activate virtual environment (optional)
 python -m venv .venv
@@ -186,7 +186,7 @@ checkpoints/
 ## 📂 Project Structure
 
 ```
-nugie-jax-nemotron-3-nano/
+nugie-jax-nemotron-3-super/
 ├── pretrained.py              # Pretraining loop, evaluation, and interactive chat (Super)
 ├── nemotron.py                # Model assembly: NemotronNanoBlock + NemotronSuperBlock
 ├── attention.py               # Grouped-Query Attention (GQA) implementation
@@ -382,7 +382,7 @@ This is primarily an educational project. Feel free to:
 - [ ] Longer sequence length testing
 - [ ] Scaling to larger model sizes
 - [ ] Advanced evaluation metrics
-- [ ] Notebook update for Nemotron 3 Super workflow
+- [x] Notebook update for Nemotron 3 Super workflow
 
 ---
 
